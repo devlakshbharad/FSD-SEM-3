@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> about colors</title>
+        <style>
+            /* types of represent color */
+            p{
+                /* color:darkblue; */
+                /* color: #ffffff; hex-colors  */
+                color: rgb(7, 115,23);
+                /* color:rgba(red, green, blue, alpha)  */
+                /* here alpha means lightness of color */
+
+            }
+
+            /* if we want border with all diifrent style */
+            .border{
+                border-style: dashed dotted double solid ;
+                border-width: 5px 5px 2px 2px;
+                border-color: red green blue orange;
+            }
+
+            ul li:nth-child(2){background-color:yellow ;color:red;font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; }
+            ul li:not(selectd){
+                background-color: black;color:white
+            }
+            input[type="text"] :focus{
+                color:red;background-color: white;
+            }
+        </style>
+    </head>
+    <body>
+        <p>
+            colors
+        </p>
+        <div class="border" style="text-align:center ;color:yellow">
+            Hello
+
+        </div>
+        <ul>
+            <li>
+               not favourite
+            </li>
+            <li>
+                favourite
+            </li>
+            <li>
+                not favourite
+            </li>
+        </ul>
+        <!-- example of place holder -->
+        <label> name</label>
+        <input type="text" placeholder="enter the name" >
+    </body>
+</html>

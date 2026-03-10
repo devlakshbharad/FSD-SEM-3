@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    @keyframes abc {
+
+        0%{
+            background-color: black;
+            left:0px;
+            top:0px
+        }
+        50%{
+            background-color: yellow;
+            left: 100px;
+            top: 500px;
+            transform: rotate(2100deg);
+            border-radius: 50%;
+
+        }
+        100%{
+            background-color: blue;
+            left:800px;
+            top:0px
+        }
+    }
+    div{
+        height: 200px;
+                width: 200px;
+                background-color: brown;
+                position: relative;
+                animation-name: abc;
+                animation-delay: 0s;
+                animation-duration: 5s;
+                animation-iteration-count: infinite;
+                
+    }
+    </style>
+</head>
+<body>
+    <div>
+
+    </div>
+    
+</body>
+</html>

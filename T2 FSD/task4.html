@@ -1,0 +1,116 @@
+<!--  Selcetors
+  1) element selectors
+  2) class selectors
+  3) id selectors
+  4) child slectors
+  5) attribute selectors
+  6) pseudo selectors-->
+  <!DOCTYPE html>
+  <html>
+    <head>
+        <style>
+
+
+            /* 1) element selctors */
+            p{
+                color: red;background-color: yellow;
+            }
+
+
+
+            /* 2) class selectors "."    */
+            .a{
+                color:red;background-color: yellow;
+            }
+
+
+
+            /* 3) id selectors "#"   */
+            #abc{
+                color:red;background-color: yellow;
+            }
+            
+            /* 4) child attribute */
+            div >p{
+                color:red;background-color: yellow;
+            }
+
+            /* 5) atribute selectors */
+
+            *{
+                margin:0;
+                padding:0;
+            }
+
+            /* 6) pseudo selectors*/
+            a:link{
+                color:green 
+            }
+            a:active{
+                color:yellow
+
+            }
+            a:visited{
+                color:blue
+            }
+            a:hover{
+                color:cyan
+            }
+
+
+        </style>
+    </head>
+    <body>
+        <p>Hello</p>
+        <h1 class="a"> hii</h1>
+        <h2 id="abc"> what's up</h2>
+        <div>
+            <p>  roger</p>
+        </div>
+        <a href="https://www.instagram.com" target="_blank"> click me</a>
+
+
+
+        
+
+
+    </body>
+  </html>
+
+  <!-- **  box-padding----------- contrnd,padding,border,magin -->
+
+
+  <html>
+  <head>
+    <style>
+    .box{
+        color:red;
+        background-color: black;
+        padding: 10px;
+        height: 100px;
+        margin: 5px;
+        border:3px solid black;
+        box-sizing:content-box
+    }
+    .box1{
+       background-color: blue;
+    }
+    .box2{
+        background-color: pink;
+    }
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    </style>
+     </head>
+    <body>
+        <p class="box"> iam box</p>
+        <p class="box box1">
+            hello i am box-1
+        </p >
+        <p class="box box2"> i am box-2</p>
+
+    </body>
+ 
+  </html>

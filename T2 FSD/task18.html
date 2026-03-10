@@ -1,0 +1,80 @@
+<!-- transform -->
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            div{
+                height: 100px;
+                width: 100px;
+                background-color: red;
+                margin: 20px;
+            
+            }
+            .a:hover{
+                transform: rotate(45deg);
+            }
+            .b:hover{
+                transform: scale(2,0.5);
+            }
+            .c:hover{
+                transform: skewY(45deg);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="a" style="text-align: center;">
+            Box-1
+        </div>
+        <div class="b">
+            Box-2
+        </div>
+        <div class="c">
+            Box-3
+        </div>
+            
+    </body>
+</html>
+<br>
+<br>
+
+<!-- firstbox-rotate 90deg,width will be 50% more a -->
+ <!-- secondbox-rotate 45deg,and skewy 30deg -->
+  <!-- thirdbox will have image and image can skrech at (x) horizontal-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            div{
+                height: 100px;
+                width: 100px;
+                background-color: cyan;
+                color: green;
+
+            }
+            .a:hover{
+                background-color: yellow;transform: translate(100px,100px) rotate(90deg) scale(1.5,1);
+            }
+            .b:hover{
+                background-color: yellow;transform: rotate(45deg) skewY(30deg);height: 200px;width: 200px;
+            }
+            .c:hover{
+                background-color: yellow;transform:scaleX(-1) ;height: 150px;width: 150px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="a">
+            box-1
+
+        </div>
+        <div class="b">
+            box-2
+
+        </div>
+        <div class="c"><img src="download.jpeg" height="300px" width="300px"
+            box-3
+
+        </div>
+    </body>
+</html>

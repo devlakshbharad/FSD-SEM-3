@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient Types Demo</title>
+    <style>
+        div {
+            height: 300px;
+            width: 500px;
+            background-color: pink;
+            margin: 20px;
+            transition: 0.5s;
+        }
+
+        /* 🔸 Linear Gradient (Top to Bottom) */
+        .a:hover {
+            background-image: linear-gradient(red, green, blue);
+        }
+
+        /* 🔸 Linear Gradient (Left to Right) */
+        .b:hover {
+            background-image: linear-gradient(to right, red, green, blue);
+        }
+
+        /* 🔸 Radial Gradient (Circle) */
+        .c:hover {
+            background-image: radial-gradient(circle, red 10%, green 20%, blue 50%);
+        }
+
+        /* 🔸 Conic Gradient (Angle-based, blended) */
+        .d:hover {
+            background-image: conic-gradient( red 10%, green 20%, blue 50%);
+        }
+
+        /* 🔸 Conic Gradient (Equal pie slices) */
+        .e:hover {
+            background-image: conic-gradient(
+                
+                red 0deg 90deg,
+                green 90deg 180deg,
+                blue 180deg 270deg,
+                cyan 270deg 360deg
+            );
+        }
+    </style>
+</head>
+<body>
+    <div class="a"></div>
+    <div class="b"></div>
+    <div class="c"></div>
+    <div class="d"></div>
+    <div class="e"></div>
+</body>
+</html>

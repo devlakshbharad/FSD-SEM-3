@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    button{
+        
+        background-color:red ;
+        padding: 20px;
+        font-size: 20px;
+    }
+
+    button:hover{
+        background-color: yellow;
+    }
+    button:active{
+        background-color: pink;
+    }
+    input[type="text"]:focus{
+        background-color: red;
+
+    }
+    ul li:nth-child(2){
+        color: red;
+        font-weight: bold;
+    }
+    ul li:not(.special){
+        color: aqua;
+        font-style: italic;
+    }
+</style>
+<body>
+    <button>Submit</button>
+    <input type="text" placeholder="click for focus">
+    <ul>
+        <li>
+            item-1
+        </li>
+        <li>
+            item-2
+        </li>
+        <li>
+            item-3
+        </li>
+        <li>
+            item-4
+        </li>
+    </ul>
+    
+</body>
+</html>
